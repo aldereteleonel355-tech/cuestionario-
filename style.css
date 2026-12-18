@@ -1,0 +1,37 @@
+body {
+    background-image:url(fulbo3.jpg);
+    background-repeat: no-repeat;
+    background-size: 1800px 900px;
+
+}
+
+.a {
+    text-align: center;
+    color: rgb(9, 255, 0); 
+    background-color: rgba(95, 158, 160, 0.614);
+    border-radius: 10px;
+    padding: 10px;
+ 
+}
+
+.e{
+    display: block;
+    margin: auto;
+    background-color: rgb(252, 166, 36);
+    color: white;
+    padding: 10px 10px;
+    border: none;
+    border-radius: 20px;
+    color: white;
+}
+
+.e:hover{
+    background-color: rgb(255, 241, 216);
+    color: white;
+}
+
+.o{
+    border-radius: 20px;
+    border-width: 10px;
+    background-color: rgba(0, 0, 0, 0.262);
+}

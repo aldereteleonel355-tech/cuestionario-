@@ -1,0 +1,33 @@
+body {
+    background-color: crimson;
+    text-align: center;
+}
+
+.ñ {
+    color: springgreen;
+    border-radius: 10px;
+}
+
+.j{
+    border-radius: 10px;
+}
+.a{
+   color: aqua
+   
+}
+
+.pa{
+    display: block;
+    margin: auto;
+    background-color: rgb(141, 66, 255);
+    color: white;
+    padding: 10px 10px;
+    border: none;
+    border-radius: 20px;
+    color: white;
+}
+
+.pa:hover{
+    background-color: rgb(255, 241, 216);
+    color: white;
+}

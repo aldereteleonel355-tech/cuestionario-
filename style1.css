@@ -1,0 +1,204 @@
+body {
+    background-image: url(camiseta.jpg);
+
+    background-size: contain;
+    background-size: 2000px 2500px;
+}
+
+.p {
+    border-radius: 10px;
+    border-radius: 10px;
+    border-width: 10px;
+    background-color: rgba(91, 255, 228, 0.625);
+}
+
+.p:hover {
+    transform: translate(-5px);
+    box-shadow: 0 5px 15 px rgb(244, 242, 242);
+}
+
+.o {
+    border-radius: 10px;
+    border-radius: 10px;
+    border-width: 10px;
+    background-color: rgba(255, 156, 7, 0.603);
+}
+
+.o:hover {
+    transform: translate(-5px);
+    box-shadow: 0 5px 15 px rgb(244, 242, 242);
+}
+
+.i {
+    border-radius: 10px;
+    border-radius: 10px;
+    border-width: 10px;
+    background-color: rgba(0, 255, 119, 0.616);
+}
+
+.i:hover {
+    transform: translate(-5px);
+    box-shadow: 0 5px 15 px rgb(244, 242, 242);
+}
+
+.u {
+    border-radius: 10px;
+    border-radius: 10px;
+    border-width: 10px;
+    background-color: rgba(239, 135, 229, 0.622);
+}
+
+.u:hover {
+    transform: translate(-5px);
+    box-shadow: 0 5px 15 px rgb(244, 242, 242);
+}
+
+.y {
+    border-radius: 10px;
+    border-radius: 10px;
+    border-width: 10px;
+    background-color: rgba(91, 255, 228, 0.625);
+}
+
+.y:hover {
+    transform: translate(-5px);
+    box-shadow: 0 5px 15 px rgb(244, 242, 242);
+}
+
+.t {
+    border-radius: 10px;
+    border-radius: 10px;
+    border-width: 10px;
+    background-color: rgba(19, 228, 208, 0.592);
+}
+
+.t:hover {
+    transform: translate(-5px);
+    box-shadow: 0 5px 15 px rgb(244, 242, 242);
+}
+
+.r {
+    border-radius: 10px;
+    border-radius: 10px;
+    border-width: 10px;
+    background-color: rgba(54, 200, 248, 0.71)
+}
+
+.r:hover {
+    transform: translate(-5px);
+    box-shadow: 0 5px 15 px rgb(244, 242, 242);
+}
+
+.e {
+    border-radius: 10px;
+    border-radius: 10px;
+    border-width: 10px;
+    background-color: rgba(0, 255, 140, 0.573);
+}
+
+.e:hover {
+    transform: translate(-5px);
+    box-shadow: 0 5px 15 px rgb(244, 242, 242);
+
+}
+
+.a:hover {
+    transform: translate(-5px);
+    box-shadow: 0 5px 15 px rgb(244, 242, 242);
+}
+
+.w {
+    border-radius: 10px;
+    border-radius: 10px;
+    border-width: 10px;
+    background-color: rgba(255, 98, 255, 0.721);
+}
+
+.w:hover {
+    transform: translate(-5px);
+    box-shadow: 0 5px 15 px rgb(244, 242, 242);
+}
+
+    .q {
+        border-radius: 10px;
+        border-radius: 10px;
+        border-width: 10px;
+        background-color: rgba(0, 255, 229, 0.573);
+    }
+
+    .q:hover {
+        transform: translate(-5px);
+        box-shadow: 0 5px 15 px rgb(244, 242, 242);
+    }
+
+    .a {
+        border-radius: 10px;
+        border-radius: 10px;
+        border-width: 10px;
+        background-color: rgba(255, 0, 0, 0.619);
+    }
+
+    .a:hover {
+        transform: translate(-5px);
+        box-shadow: 0 5px 15 px rgb(244, 242, 242);
+    }
+
+    .s {
+        border-radius: 10px;
+        border-radius: 10px;
+        border-width: 10px;
+        background-color: rgba(255, 20, 145, 0.616);
+    }
+
+    .s:hover {
+        transform: translate(-5px);
+        box-shadow: 0 5px 15 px rgb(244, 242, 242);
+    }
+
+    .d {
+        border-radius: 10px;
+        border-radius: 10px;
+        border-width: 10px;
+        background-color: rgba(255, 217, 0, 0.638);
+    }
+
+    .d:hover {
+        transform: translate(-5px);
+        box-shadow: 0 5px 15 px rgb(244, 242, 242);
+    }
+
+    .f {
+        border-radius: 10px;
+        border-radius: 10px;
+        border-width: 10px;
+        background-color: rgba(247, 171, 19, 0.821);
+    }
+
+    .f:hover {
+        transform: translate(-5px);
+        box-shadow: 0 5px 15 px rgb(244, 242, 242);
+    }
+
+    .g {
+        border-radius: 10px;
+        border-radius: 10px;
+        border-width: 10px;
+        background-color: rgba(30, 128, 255, 0.871);
+    }
+
+    .g:hover {
+        transform: translate(-5px);
+        box-shadow: 0 5px 15 px rgb(244, 242, 242);
+    }
+
+    .po {
+        text-align: center;
+        color: rgb(241, 41, 6);
+        border-radius: 10px;
+        background-color: rgba(2, 255, 221, 0.637);
+    }
+    .as{
+        text-align: center;
+        border-radius: 10px;
+        background-color: yellow;
+    }
